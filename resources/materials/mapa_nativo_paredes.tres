@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b6mqikvcx0w7c"]
+
+[ext_resource type="Texture2D" uid="uid://c7q3v8nrqfc22" path="res://assets/texture/madeira estilizadas/StylizedWoodPlanks/StylizedWoodPlanks_02/StylizedWoodPlanks_02_basecolor.jpg" id="1_vu0ws"]
+[ext_resource type="Texture2D" uid="uid://vabdvfthym3k" path="res://assets/texture/madeira estilizadas/StylizedWoodPlanks/StylizedWoodPlanks_02/StylizedWoodPlanks_02_ambientocclusion.jpg" id="2_gj3aq"]
+[ext_resource type="Texture2D" uid="uid://do37ubbvqwch7" path="res://assets/texture/madeira estilizadas/StylizedWoodPlanks/StylizedWoodPlanks_02/StylizedWoodPlanks_02_height.jpg" id="3_nuoxr"]
+[ext_resource type="Texture2D" uid="uid://dd583bfykj5lj" path="res://assets/texture/madeira estilizadas/StylizedWoodPlanks/StylizedWoodPlanks_02/StylizedWoodPlanks_02_normal.jpg" id="4_t5ipe"]
+[ext_resource type="Texture2D" uid="uid://rbvv7krdi8gw" path="res://assets/texture/madeira estilizadas/StylizedWoodPlanks/StylizedWoodPlanks_02/StylizedWoodPlanks_02_roughness.jpg" id="5_1ocvf"]
+
+[resource]
+albedo_texture = ExtResource("1_vu0ws")
+roughness_texture = ExtResource("5_1ocvf")
+normal_enabled = true
+normal_texture = ExtResource("4_t5ipe")
+ao_enabled = true
+ao_texture = ExtResource("2_gj3aq")
+heightmap_enabled = true
+heightmap_texture = ExtResource("3_nuoxr")
+uv1_scale = Vector3(0.1, 0.1, 0.1)
+uv1_triplanar = true
+uv1_world_triplanar = true
+texture_filter = 0

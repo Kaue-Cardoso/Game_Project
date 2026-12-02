@@ -36,7 +36,7 @@ Desktop.ini
 !.env.example
 !.env.sample
 
-# Manter no Git: *.uid, *.import, export_presets.cfg, addons/ e terrain/.
+# Manter no Git: *.uid, *.import, export_presets.cfg e addons/.
 # Esses arquivos preservam referencias, opcoes de importacao e dados do jogo.
 
 # Historico local da conversa de desenvolvimento.

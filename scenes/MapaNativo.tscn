@@ -1,0 +1,1162 @@
+[gd_scene format=3 uid="uid://dxtcf7dpcs7kh"]
+
+[ext_resource type="Material" uid="uid://b6mqikvcx0w7c" path="res://resources/materials/mapa_nativo_paredes.tres" id="1_paredes"]
+
+[sub_resource type="BoxMesh" id="Mesh_001"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(60, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_001"]
+resource_local_to_scene = true
+size = Vector3(60, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_002"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(1.5, 6, 3.2991)
+
+[sub_resource type="BoxShape3D" id="Shape_002"]
+resource_local_to_scene = true
+size = Vector3(1.5, 6, 3.2991)
+
+[sub_resource type="BoxMesh" id="Mesh_003"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(1.5, 6, 8.0991)
+
+[sub_resource type="BoxShape3D" id="Shape_003"]
+resource_local_to_scene = true
+size = Vector3(1.5, 6, 8.0991)
+
+[sub_resource type="BoxMesh" id="Mesh_004"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(1.5, 6, 8.0991)
+
+[sub_resource type="BoxShape3D" id="Shape_004"]
+resource_local_to_scene = true
+size = Vector3(1.5, 6, 8.0991)
+
+[sub_resource type="BoxMesh" id="Mesh_005"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(1.5, 6, 14.9991)
+
+[sub_resource type="BoxShape3D" id="Shape_005"]
+resource_local_to_scene = true
+size = Vector3(1.5, 6, 14.9991)
+
+[sub_resource type="BoxMesh" id="Mesh_006"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(0.03, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_006"]
+resource_local_to_scene = true
+size = Vector3(0.03, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_007"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(8.0691, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_007"]
+resource_local_to_scene = true
+size = Vector3(8.0691, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_008"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(7.1994, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_008"]
+resource_local_to_scene = true
+size = Vector3(7.1994, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_009"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(2.3991, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_009"]
+resource_local_to_scene = true
+size = Vector3(2.3991, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_010"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(2.6994, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_010"]
+resource_local_to_scene = true
+size = Vector3(2.6994, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_011"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(1.5, 3.0009, 19.1985)
+
+[sub_resource type="BoxShape3D" id="Shape_011"]
+resource_local_to_scene = true
+size = Vector3(1.5, 3.0009, 19.1985)
+
+[sub_resource type="BoxMesh" id="Mesh_012"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(1.5, 3.0009, 14.3985)
+
+[sub_resource type="BoxShape3D" id="Shape_012"]
+resource_local_to_scene = true
+size = Vector3(1.5, 3.0009, 14.3985)
+
+[sub_resource type="BoxMesh" id="Mesh_013"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(1.5, 3.0009, 7.4985)
+
+[sub_resource type="BoxShape3D" id="Shape_013"]
+resource_local_to_scene = true
+size = Vector3(1.5, 3.0009, 7.4985)
+
+[sub_resource type="BoxMesh" id="Mesh_014"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(8.0691, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_014"]
+resource_local_to_scene = true
+size = Vector3(8.0691, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_015"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(7.1994, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_015"]
+resource_local_to_scene = true
+size = Vector3(7.1994, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_016"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(8.1, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_016"]
+resource_local_to_scene = true
+size = Vector3(8.1, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_017"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(7.8, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_017"]
+resource_local_to_scene = true
+size = Vector3(7.8, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_018"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(8.7, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_018"]
+resource_local_to_scene = true
+size = Vector3(8.7, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_019"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(3.2994, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_019"]
+resource_local_to_scene = true
+size = Vector3(3.2994, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_020"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(1.7391, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_020"]
+resource_local_to_scene = true
+size = Vector3(1.7391, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_021"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(1.5, 3.0009, 25.1988)
+
+[sub_resource type="BoxShape3D" id="Shape_021"]
+resource_local_to_scene = true
+size = Vector3(1.5, 3.0009, 25.1988)
+
+[sub_resource type="BoxMesh" id="Mesh_022"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(1.5, 6, 58.53)
+
+[sub_resource type="BoxShape3D" id="Shape_022"]
+resource_local_to_scene = true
+size = Vector3(1.5, 6, 58.53)
+
+[sub_resource type="BoxMesh" id="Mesh_023"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(1.5, 6, 58.65)
+
+[sub_resource type="BoxShape3D" id="Shape_023"]
+resource_local_to_scene = true
+size = Vector3(1.5, 6, 58.65)
+
+[sub_resource type="BoxMesh" id="Mesh_024"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(8.0691, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_024"]
+resource_local_to_scene = true
+size = Vector3(8.0691, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_025"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(7.1994, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_025"]
+resource_local_to_scene = true
+size = Vector3(7.1994, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_026"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(8.1, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_026"]
+resource_local_to_scene = true
+size = Vector3(8.1, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_027"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(7.8, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_027"]
+resource_local_to_scene = true
+size = Vector3(7.8, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_028"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(2.9994, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_028"]
+resource_local_to_scene = true
+size = Vector3(2.9994, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_029"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(2.6991, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_029"]
+resource_local_to_scene = true
+size = Vector3(2.6991, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_030"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(8.04, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_030"]
+resource_local_to_scene = true
+size = Vector3(8.04, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_031"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(1.5, 3.0009, 21.5985)
+
+[sub_resource type="BoxShape3D" id="Shape_031"]
+resource_local_to_scene = true
+size = Vector3(1.5, 3.0009, 21.5985)
+
+[sub_resource type="BoxMesh" id="Mesh_032"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(1.5, 3.0009, 21.5985)
+
+[sub_resource type="BoxShape3D" id="Shape_032"]
+resource_local_to_scene = true
+size = Vector3(1.5, 3.0009, 21.5985)
+
+[sub_resource type="BoxMesh" id="Mesh_033"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(1.5, 3.0009, 29.9991)
+
+[sub_resource type="BoxShape3D" id="Shape_033"]
+resource_local_to_scene = true
+size = Vector3(1.5, 3.0009, 29.9991)
+
+[sub_resource type="BoxMesh" id="Mesh_034"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(8.7, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_034"]
+resource_local_to_scene = true
+size = Vector3(8.7, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_035"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(2.6994, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_035"]
+resource_local_to_scene = true
+size = Vector3(2.6994, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_036"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(2.3391, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_036"]
+resource_local_to_scene = true
+size = Vector3(2.3391, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_037"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(8.0691, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_037"]
+resource_local_to_scene = true
+size = Vector3(8.0691, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_038"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(7.1994, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_038"]
+resource_local_to_scene = true
+size = Vector3(7.1994, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_039"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(2.3991, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_039"]
+resource_local_to_scene = true
+size = Vector3(2.3991, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_040"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(2.6994, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_040"]
+resource_local_to_scene = true
+size = Vector3(2.6994, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_041"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(1.5, 3.0009, 10.7985)
+
+[sub_resource type="BoxShape3D" id="Shape_041"]
+resource_local_to_scene = true
+size = Vector3(1.5, 3.0009, 10.7985)
+
+[sub_resource type="BoxMesh" id="Mesh_042"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(1.5, 3.0009, 5.3991)
+
+[sub_resource type="BoxShape3D" id="Shape_042"]
+resource_local_to_scene = true
+size = Vector3(1.5, 3.0009, 5.3991)
+
+[sub_resource type="BoxMesh" id="Mesh_043"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(1.5, 3.0009, 5.3991)
+
+[sub_resource type="BoxShape3D" id="Shape_043"]
+resource_local_to_scene = true
+size = Vector3(1.5, 3.0009, 5.3991)
+
+[sub_resource type="BoxMesh" id="Mesh_044"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(1.5, 3.0009, 5.3991)
+
+[sub_resource type="BoxShape3D" id="Shape_044"]
+resource_local_to_scene = true
+size = Vector3(1.5, 3.0009, 5.3991)
+
+[sub_resource type="BoxMesh" id="Mesh_045"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(0.03, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_045"]
+resource_local_to_scene = true
+size = Vector3(0.03, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_046"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(18.27, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_046"]
+resource_local_to_scene = true
+size = Vector3(18.27, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_047"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(8.1, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_047"]
+resource_local_to_scene = true
+size = Vector3(8.1, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_048"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(7.8, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_048"]
+resource_local_to_scene = true
+size = Vector3(7.8, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_049"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(8.7, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_049"]
+resource_local_to_scene = true
+size = Vector3(8.7, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_050"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(8.04, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_050"]
+resource_local_to_scene = true
+size = Vector3(8.04, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_051"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(0.06, 6, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_051"]
+resource_local_to_scene = true
+size = Vector3(0.06, 6, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_052"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(3.0015, 2.9991, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_052"]
+resource_local_to_scene = true
+size = Vector3(3.0015, 2.9991, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_053"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(3.0015, 2.9991, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_053"]
+resource_local_to_scene = true
+size = Vector3(3.0015, 2.9991, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_054"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(3.0015, 2.9991, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_054"]
+resource_local_to_scene = true
+size = Vector3(3.0015, 2.9991, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_055"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(3.0015, 2.9991, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_055"]
+resource_local_to_scene = true
+size = Vector3(3.0015, 2.9991, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_056"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(1.5, 2.9991, 55.2009)
+
+[sub_resource type="BoxShape3D" id="Shape_056"]
+resource_local_to_scene = true
+size = Vector3(1.5, 2.9991, 55.2009)
+
+[sub_resource type="BoxMesh" id="Mesh_057"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(3.0015, 2.9991, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_057"]
+resource_local_to_scene = true
+size = Vector3(3.0015, 2.9991, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_058"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(3.0015, 2.9991, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_058"]
+resource_local_to_scene = true
+size = Vector3(3.0015, 2.9991, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_059"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(1.5, 2.9991, 50.4009)
+
+[sub_resource type="BoxShape3D" id="Shape_059"]
+resource_local_to_scene = true
+size = Vector3(1.5, 2.9991, 50.4009)
+
+[sub_resource type="BoxMesh" id="Mesh_060"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(1.5, 2.9991, 50.4009)
+
+[sub_resource type="BoxShape3D" id="Shape_060"]
+resource_local_to_scene = true
+size = Vector3(1.5, 2.9991, 50.4009)
+
+[sub_resource type="BoxMesh" id="Mesh_061"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(1.5, 2.9991, 43.5009)
+
+[sub_resource type="BoxShape3D" id="Shape_061"]
+resource_local_to_scene = true
+size = Vector3(1.5, 2.9991, 43.5009)
+
+[sub_resource type="BoxMesh" id="Mesh_062"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(3.0015, 2.9991, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_062"]
+resource_local_to_scene = true
+size = Vector3(3.0015, 2.9991, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_063"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(3.0015, 2.9991, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_063"]
+resource_local_to_scene = true
+size = Vector3(3.0015, 2.9991, 1.5)
+
+[sub_resource type="BoxMesh" id="Mesh_064"]
+resource_local_to_scene = true
+material = ExtResource("1_paredes")
+size = Vector3(3.0015, 2.9991, 1.5)
+
+[sub_resource type="BoxShape3D" id="Shape_064"]
+resource_local_to_scene = true
+size = Vector3(3.0015, 2.9991, 1.5)
+
+[node name="MapaNativo" type="Node3D" unique_id=1432628949]
+metadata/descricao = "Paredes e vergas reconstruidas com BoxMesh e BoxShape3D nativos. Piso e teto pertencem a TestMap."
+
+[node name="Paredes" type="Node3D" parent="." unique_id=1458170163]
+
+[node name="Parede_001" type="StaticBody3D" parent="Paredes" unique_id=1616034070]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, -29.25)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_001" unique_id=633377619]
+mesh = SubResource("Mesh_001")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_001" unique_id=17389518]
+shape = SubResource("Shape_001")
+
+[node name="Parede_002" type="StaticBody3D" parent="Paredes" unique_id=642783894]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 3, -26.85045)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_002" unique_id=905251053]
+mesh = SubResource("Mesh_002")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_002" unique_id=2123634137]
+shape = SubResource("Shape_002")
+
+[node name="Parede_003" type="StaticBody3D" parent="Paredes" unique_id=13751137]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 3, -24.45045)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_003" unique_id=622945232]
+mesh = SubResource("Mesh_003")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_003" unique_id=953683258]
+shape = SubResource("Shape_003")
+
+[node name="Parede_004" type="StaticBody3D" parent="Paredes" unique_id=2003299684]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.65, 3, -24.45045)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_004" unique_id=1538532081]
+mesh = SubResource("Mesh_004")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_004" unique_id=872911175]
+shape = SubResource("Shape_004")
+
+[node name="Parede_005" type="StaticBody3D" parent="Paredes" unique_id=1376084368]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15, 3, -21.00045)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_005" unique_id=797770]
+mesh = SubResource("Mesh_005")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_005" unique_id=873128032]
+shape = SubResource("Shape_005")
+
+[node name="Parede_006" type="StaticBody3D" parent="Paredes" unique_id=1328251367]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.985, 3, -17.25)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_006" unique_id=2082068210]
+mesh = SubResource("Mesh_006")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_006" unique_id=1216675557]
+shape = SubResource("Shape_006")
+
+[node name="Parede_007" type="StaticBody3D" parent="Paredes" unique_id=1011764494]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.43545, 3, -17.25)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_007" unique_id=592903586]
+mesh = SubResource("Mesh_007")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_007" unique_id=705869905]
+shape = SubResource("Shape_007")
+
+[node name="Parede_008" type="StaticBody3D" parent="Paredes" unique_id=919056658]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.7997, 3, -17.25)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_008" unique_id=899557]
+mesh = SubResource("Mesh_008")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_008" unique_id=1539216465]
+shape = SubResource("Shape_008")
+
+[node name="Parede_009" type="StaticBody3D" parent="Paredes" unique_id=2089902460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.50045, 3, -17.25)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_009" unique_id=397705523]
+mesh = SubResource("Mesh_009")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_009" unique_id=703731553]
+shape = SubResource("Shape_009")
+
+[node name="Parede_010" type="StaticBody3D" parent="Paredes" unique_id=73983485]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9497, 3, -17.25)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_010" unique_id=1857639031]
+mesh = SubResource("Mesh_010")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_010" unique_id=1694552232]
+shape = SubResource("Shape_010")
+
+[node name="Parede_011" type="StaticBody3D" parent="Paredes" unique_id=2133499697]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 1.50045, -12.60015)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_011" unique_id=734705800]
+mesh = SubResource("Mesh_011")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_011" unique_id=85540872]
+shape = SubResource("Shape_011")
+
+[node name="Parede_012" type="StaticBody3D" parent="Paredes" unique_id=585532594]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 1.50045, -10.20015)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_012" unique_id=1244091267]
+mesh = SubResource("Mesh_012")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_012" unique_id=1180163559]
+shape = SubResource("Shape_012")
+
+[node name="Parede_013" type="StaticBody3D" parent="Paredes" unique_id=405478372]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15, 1.50045, -6.75015)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_013" unique_id=542383818]
+mesh = SubResource("Mesh_013")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_013" unique_id=2146947579]
+shape = SubResource("Shape_013")
+
+[node name="Parede_014" type="StaticBody3D" parent="Paredes" unique_id=2055487825]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.43545, 3, -5.97)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_014" unique_id=196236291]
+mesh = SubResource("Mesh_014")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_014" unique_id=553426815]
+shape = SubResource("Shape_014")
+
+[node name="Parede_015" type="StaticBody3D" parent="Paredes" unique_id=1077097725]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.7997, 3, -5.97)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_015" unique_id=222856407]
+mesh = SubResource("Mesh_015")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_015" unique_id=313828075]
+shape = SubResource("Shape_015")
+
+[node name="Parede_016" type="StaticBody3D" parent="Paredes" unique_id=1578918077]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.65, 3, -5.97)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_016" unique_id=494590268]
+mesh = SubResource("Mesh_016")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_016" unique_id=1303327745]
+shape = SubResource("Shape_016")
+
+[node name="Parede_017" type="StaticBody3D" parent="Paredes" unique_id=793251075]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8, 3, -5.97)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_017" unique_id=405707326]
+mesh = SubResource("Mesh_017")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_017" unique_id=1430984204]
+shape = SubResource("Shape_017")
+
+[node name="Parede_018" type="StaticBody3D" parent="Paredes" unique_id=1977843455]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.55, 3, -5.97)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_018" unique_id=636350593]
+mesh = SubResource("Mesh_018")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_018" unique_id=375367896]
+shape = SubResource("Shape_018")
+
+[node name="Parede_019" type="StaticBody3D" parent="Paredes" unique_id=1125773799]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.0497, 3, -5.97)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_019" unique_id=2059815938]
+mesh = SubResource("Mesh_019")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_019" unique_id=463116676]
+shape = SubResource("Shape_019")
+
+[node name="Parede_020" type="StaticBody3D" parent="Paredes" unique_id=665735541]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.57045, 3, -5.97)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_020" unique_id=1831055685]
+mesh = SubResource("Mesh_020")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_020" unique_id=1094459170]
+shape = SubResource("Shape_020")
+
+[node name="Parede_021" type="StaticBody3D" parent="Paredes" unique_id=1658040994]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.65, 1.50045, -4.8)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_021" unique_id=1987833240]
+mesh = SubResource("Mesh_021")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_021" unique_id=1757231361]
+shape = SubResource("Shape_021")
+
+[node name="Parede_022" type="StaticBody3D" parent="Paredes" unique_id=510191471]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.22, 3, 0.765)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_022" unique_id=2031334493]
+mesh = SubResource("Mesh_022")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_022" unique_id=1922817441]
+shape = SubResource("Shape_022")
+
+[node name="Parede_023" type="StaticBody3D" parent="Paredes" unique_id=1165241402]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.19, 3, 0.825)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_023" unique_id=580387861]
+mesh = SubResource("Mesh_023")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_023" unique_id=1658266703]
+shape = SubResource("Shape_023")
+
+[node name="Parede_024" type="StaticBody3D" parent="Paredes" unique_id=813909468]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.43545, 3, 3.03)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_024" unique_id=360319070]
+mesh = SubResource("Mesh_024")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_024" unique_id=219364549]
+shape = SubResource("Shape_024")
+
+[node name="Parede_025" type="StaticBody3D" parent="Paredes" unique_id=1910049303]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.7997, 3, 3.03)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_025" unique_id=1737124590]
+mesh = SubResource("Mesh_025")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_025" unique_id=104711119]
+shape = SubResource("Shape_025")
+
+[node name="Parede_026" type="StaticBody3D" parent="Paredes" unique_id=869627986]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.65, 3, 3.03)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_026" unique_id=445478806]
+mesh = SubResource("Mesh_026")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_026" unique_id=2098744323]
+shape = SubResource("Shape_026")
+
+[node name="Parede_027" type="StaticBody3D" parent="Paredes" unique_id=1710578617]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8, 3, 3.03)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_027" unique_id=1912394760]
+mesh = SubResource("Mesh_027")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_027" unique_id=1752447442]
+shape = SubResource("Shape_027")
+
+[node name="Parede_028" type="StaticBody3D" parent="Paredes" unique_id=249377498]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.6997, 3, 3.03)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_028" unique_id=1042928280]
+mesh = SubResource("Mesh_028")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_028" unique_id=1427273665]
+shape = SubResource("Shape_028")
+
+[node name="Parede_029" type="StaticBody3D" parent="Paredes" unique_id=904858780]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.55045, 3, 3.03)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_029" unique_id=932675656]
+mesh = SubResource("Mesh_029")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_029" unique_id=1721031820]
+shape = SubResource("Shape_029")
+
+[node name="Parede_030" type="StaticBody3D" parent="Paredes" unique_id=1262680286]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.42, 3, 3.03)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_030" unique_id=469124587]
+mesh = SubResource("Mesh_030")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_030" unique_id=1817198399]
+shape = SubResource("Shape_030")
+
+[node name="Parede_031" type="StaticBody3D" parent="Paredes" unique_id=687284309]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15, 1.50045, 10.80015)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_031" unique_id=2027626203]
+mesh = SubResource("Mesh_031")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_031" unique_id=387686803]
+shape = SubResource("Shape_031")
+
+[node name="Parede_032" type="StaticBody3D" parent="Paredes" unique_id=164895414]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 1.50045, 10.80015)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_032" unique_id=430022665]
+mesh = SubResource("Mesh_032")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_032" unique_id=1422160821]
+shape = SubResource("Shape_032")
+
+[node name="Parede_033" type="StaticBody3D" parent="Paredes" unique_id=1079457574]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 1.50045, 15.00045)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_033" unique_id=1278983867]
+mesh = SubResource("Mesh_033")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_033" unique_id=1178342048]
+shape = SubResource("Shape_033")
+
+[node name="Parede_034" type="StaticBody3D" parent="Paredes" unique_id=1500549479]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.55, 3, 15.45)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_034" unique_id=406846585]
+mesh = SubResource("Mesh_034")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_034" unique_id=2120302126]
+shape = SubResource("Shape_034")
+
+[node name="Parede_035" type="StaticBody3D" parent="Paredes" unique_id=714589468]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.7497, 3, 15.45)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_035" unique_id=1483466138]
+mesh = SubResource("Mesh_035")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_035" unique_id=413797658]
+shape = SubResource("Shape_035")
+
+[node name="Parede_036" type="StaticBody3D" parent="Paredes" unique_id=846274517]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.27045, 3, 15.45)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_036" unique_id=1204273121]
+mesh = SubResource("Mesh_036")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_036" unique_id=1177277512]
+shape = SubResource("Shape_036")
+
+[node name="Parede_037" type="StaticBody3D" parent="Paredes" unique_id=1663420686]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.43545, 3, 15.75)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_037" unique_id=163705928]
+mesh = SubResource("Mesh_037")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_037" unique_id=327639930]
+shape = SubResource("Shape_037")
+
+[node name="Parede_038" type="StaticBody3D" parent="Paredes" unique_id=483081067]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.7997, 3, 15.75)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_038" unique_id=1948250343]
+mesh = SubResource("Mesh_038")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_038" unique_id=668145840]
+shape = SubResource("Shape_038")
+
+[node name="Parede_039" type="StaticBody3D" parent="Paredes" unique_id=1206777775]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.50045, 3, 15.75)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_039" unique_id=433755401]
+mesh = SubResource("Mesh_039")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_039" unique_id=1465719238]
+shape = SubResource("Shape_039")
+
+[node name="Parede_040" type="StaticBody3D" parent="Paredes" unique_id=1095595704]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9497, 3, 15.75)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_040" unique_id=754944632]
+mesh = SubResource("Mesh_040")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_040" unique_id=1005312543]
+shape = SubResource("Shape_040")
+
+[node name="Parede_041" type="StaticBody3D" parent="Paredes" unique_id=1910385481]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.65, 1.50045, 16.20015)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_041" unique_id=791999256]
+mesh = SubResource("Mesh_041")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_041" unique_id=758779956]
+shape = SubResource("Shape_041")
+
+[node name="Parede_042" type="StaticBody3D" parent="Paredes" unique_id=118860377]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15, 1.50045, 27.30045)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_042" unique_id=343175977]
+mesh = SubResource("Mesh_042")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_042" unique_id=1821361511]
+shape = SubResource("Shape_042")
+
+[node name="Parede_043" type="StaticBody3D" parent="Paredes" unique_id=235308913]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 1.50045, 27.30045)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_043" unique_id=217635744]
+mesh = SubResource("Mesh_043")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_043" unique_id=1025746274]
+shape = SubResource("Shape_043")
+
+[node name="Parede_044" type="StaticBody3D" parent="Paredes" unique_id=1971486650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.65, 1.50045, 27.30045)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_044" unique_id=117601612]
+mesh = SubResource("Mesh_044")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_044" unique_id=284695552]
+shape = SubResource("Shape_044")
+
+[node name="Parede_045" type="StaticBody3D" parent="Paredes" unique_id=1306404831]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.985, 3, 29.25)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_045" unique_id=1878900496]
+mesh = SubResource("Mesh_045")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_045" unique_id=1291278271]
+shape = SubResource("Shape_045")
+
+[node name="Parede_046" type="StaticBody3D" parent="Paredes" unique_id=1254347721]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.335, 3, 29.25)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_046" unique_id=1486758436]
+mesh = SubResource("Mesh_046")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_046" unique_id=336344749]
+shape = SubResource("Shape_046")
+
+[node name="Parede_047" type="StaticBody3D" parent="Paredes" unique_id=1107653263]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.65, 3, 29.25)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_047" unique_id=568380316]
+mesh = SubResource("Mesh_047")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_047" unique_id=1719299294]
+shape = SubResource("Shape_047")
+
+[node name="Parede_048" type="StaticBody3D" parent="Paredes" unique_id=1628765436]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8, 3, 29.25)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_048" unique_id=1565162248]
+mesh = SubResource("Mesh_048")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_048" unique_id=271351728]
+shape = SubResource("Shape_048")
+
+[node name="Parede_049" type="StaticBody3D" parent="Paredes" unique_id=322879870]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.55, 3, 29.25)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_049" unique_id=1245036844]
+mesh = SubResource("Mesh_049")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_049" unique_id=1120946143]
+shape = SubResource("Shape_049")
+
+[node name="Parede_050" type="StaticBody3D" parent="Paredes" unique_id=803909344]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.42, 3, 29.25)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_050" unique_id=745078827]
+mesh = SubResource("Mesh_050")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_050" unique_id=2132786140]
+shape = SubResource("Shape_050")
+
+[node name="Parede_051" type="StaticBody3D" parent="Paredes" unique_id=138931341]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.97, 3, 29.25)
+
+[node name="Visual" type="MeshInstance3D" parent="Paredes/Parede_051" unique_id=275245004]
+mesh = SubResource("Mesh_051")
+
+[node name="Colisao" type="CollisionShape3D" parent="Paredes/Parede_051" unique_id=1714015736]
+shape = SubResource("Shape_051")
+
+[node name="Vergas" type="Node3D" parent="." unique_id=1464880363]
+
+[node name="Verga_001" type="StaticBody3D" parent="Vergas" unique_id=2014429218]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.90015, 4.50045, -17.25)
+
+[node name="Visual" type="MeshInstance3D" parent="Vergas/Verga_001" unique_id=2137062237]
+mesh = SubResource("Mesh_052")
+
+[node name="Colisao" type="CollisionShape3D" parent="Vergas/Verga_001" unique_id=1749981748]
+shape = SubResource("Shape_052")
+
+[node name="Verga_002" type="StaticBody3D" parent="Vergas" unique_id=1299279859]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.80015, 4.50045, -17.25)
+
+[node name="Visual" type="MeshInstance3D" parent="Vergas/Verga_002" unique_id=1397401376]
+mesh = SubResource("Mesh_053")
+
+[node name="Colisao" type="CollisionShape3D" parent="Vergas/Verga_002" unique_id=425664048]
+shape = SubResource("Shape_053")
+
+[node name="Verga_003" type="StaticBody3D" parent="Vergas" unique_id=150571872]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.90015, 4.50045, -5.97)
+
+[node name="Visual" type="MeshInstance3D" parent="Vergas/Verga_003" unique_id=1488950900]
+mesh = SubResource("Mesh_054")
+
+[node name="Colisao" type="CollisionShape3D" parent="Vergas/Verga_003" unique_id=1546211188]
+shape = SubResource("Shape_054")
+
+[node name="Verga_004" type="StaticBody3D" parent="Vergas" unique_id=2146289235]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.20015, 4.50045, -5.97)
+
+[node name="Visual" type="MeshInstance3D" parent="Vergas/Verga_004" unique_id=398591307]
+mesh = SubResource("Mesh_055")
+
+[node name="Colisao" type="CollisionShape3D" parent="Vergas/Verga_004" unique_id=2041904504]
+shape = SubResource("Shape_055")
+
+[node name="Verga_005" type="StaticBody3D" parent="Vergas" unique_id=227023793]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 4.50045, 2.39955)
+
+[node name="Visual" type="MeshInstance3D" parent="Vergas/Verga_005" unique_id=1638889047]
+mesh = SubResource("Mesh_056")
+
+[node name="Colisao" type="CollisionShape3D" parent="Vergas/Verga_005" unique_id=1551699996]
+shape = SubResource("Shape_056")
+
+[node name="Verga_006" type="StaticBody3D" parent="Vergas" unique_id=1076595037]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.90015, 4.50045, 3.03)
+
+[node name="Visual" type="MeshInstance3D" parent="Vergas/Verga_006" unique_id=212436761]
+mesh = SubResource("Mesh_057")
+
+[node name="Colisao" type="CollisionShape3D" parent="Vergas/Verga_006" unique_id=1737904445]
+shape = SubResource("Shape_057")
+
+[node name="Verga_007" type="StaticBody3D" parent="Vergas" unique_id=1771686279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.70015, 4.50045, 3.03)
+
+[node name="Visual" type="MeshInstance3D" parent="Vergas/Verga_007" unique_id=888061686]
+mesh = SubResource("Mesh_058")
+
+[node name="Colisao" type="CollisionShape3D" parent="Vergas/Verga_007" unique_id=1992715923]
+shape = SubResource("Shape_058")
+
+[node name="Verga_008" type="StaticBody3D" parent="Vergas" unique_id=1801689094]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 4.50045, 4.79955)
+
+[node name="Visual" type="MeshInstance3D" parent="Vergas/Verga_008" unique_id=2133489989]
+mesh = SubResource("Mesh_059")
+
+[node name="Colisao" type="CollisionShape3D" parent="Vergas/Verga_008" unique_id=72936036]
+shape = SubResource("Shape_059")
+
+[node name="Verga_009" type="StaticBody3D" parent="Vergas" unique_id=1155956560]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.65, 4.50045, 4.79955)
+
+[node name="Visual" type="MeshInstance3D" parent="Vergas/Verga_009" unique_id=620383531]
+mesh = SubResource("Mesh_060")
+
+[node name="Colisao" type="CollisionShape3D" parent="Vergas/Verga_009" unique_id=1395381366]
+shape = SubResource("Shape_060")
+
+[node name="Verga_010" type="StaticBody3D" parent="Vergas" unique_id=148724140]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15, 4.50045, 8.24955)
+
+[node name="Visual" type="MeshInstance3D" parent="Vergas/Verga_010" unique_id=379773303]
+mesh = SubResource("Mesh_061")
+
+[node name="Colisao" type="CollisionShape3D" parent="Vergas/Verga_010" unique_id=1206806091]
+shape = SubResource("Shape_061")
+
+[node name="Verga_011" type="StaticBody3D" parent="Vergas" unique_id=167481504]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.60015, 4.50045, 15.45)
+
+[node name="Visual" type="MeshInstance3D" parent="Vergas/Verga_011" unique_id=1749619331]
+mesh = SubResource("Mesh_062")
+
+[node name="Colisao" type="CollisionShape3D" parent="Vergas/Verga_011" unique_id=1402561077]
+shape = SubResource("Shape_062")
+
+[node name="Verga_012" type="StaticBody3D" parent="Vergas" unique_id=1435483631]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.90015, 4.50045, 15.75)
+
+[node name="Visual" type="MeshInstance3D" parent="Vergas/Verga_012" unique_id=212631640]
+mesh = SubResource("Mesh_063")
+
+[node name="Colisao" type="CollisionShape3D" parent="Vergas/Verga_012" unique_id=770339954]
+shape = SubResource("Shape_063")
+
+[node name="Verga_013" type="StaticBody3D" parent="Vergas" unique_id=464157431]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.80015, 4.50045, 15.75)
+
+[node name="Visual" type="MeshInstance3D" parent="Vergas/Verga_013" unique_id=1966739860]
+mesh = SubResource("Mesh_064")
+
+[node name="Colisao" type="CollisionShape3D" parent="Vergas/Verga_013" unique_id=955667045]
+shape = SubResource("Shape_064")

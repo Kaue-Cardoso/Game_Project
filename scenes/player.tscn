@@ -7,6 +7,10 @@
 [ext_resource type="PackedScene" path="res://scenes/ui/backpack_ui.tscn" id="5_backpack_ui"]
 [ext_resource type="Theme" uid="uid://2ym3yf3nmbpf" path="res://assets/fonts/titleFont.tres" id="6_ur7pv"]
 [ext_resource type="Script" uid="uid://btb183anmw0j7" path="res://scripts/player/player_vitals.gd" id="6_vitals"]
+[ext_resource type="Shader" uid="uid://dnkhwuffcdka" path="res://scenes/retro_filter.gdshader" id="8_smehm"]
+[ext_resource type="Script" uid="uid://dbuua545r286v" path="res://scripts/player/retro_filter.gd" id="8_ur7pv"]
+[ext_resource type="Script" uid="uid://cj741161wppa7" path="res://scripts/player/footsteeps.gd" id="10_d2wvv"]
+[ext_resource type="AudioStream" uid="uid://8xrvbcxtwgu8" path="res://sfx/sounds/Passo.mp3" id="11_3v2ag"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_x83gm"]
 radius = 0.3
@@ -59,6 +63,11 @@ properties/2/replication_mode = 1
 properties/3/path = NodePath(".:sprint_exhausted")
 properties/3/spawn = false
 properties/3/replication_mode = 1
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_rjycd"]
+shader = ExtResource("8_smehm")
+shader_parameter/effect_strength = 1.0
+shader_parameter/sepia_amount = 0.5
 
 [node name="Player" type="CharacterBody3D" unique_id=17088492]
 script = ExtResource("1_3vyb7")
@@ -158,3 +167,27 @@ script = ExtResource("6_vitals")
 [node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="Vitals" unique_id=884444608]
 replication_interval = 0.05
 replication_config = SubResource("Replication_vitals")
+
+[node name="RetroFilter" type="CanvasLayer" parent="." unique_id=1930444298]
+layer = 12
+script = ExtResource("8_ur7pv")
+
+[node name="Overlay" type="ColorRect" parent="RetroFilter" unique_id=1956560687]
+material = SubResource("ShaderMaterial_rjycd")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Footsteeps" type="Node3D" parent="." unique_id=332597103]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0)
+script = ExtResource("10_d2wvv")
+samples = Array[AudioStream]([ExtResource("11_3v2ag")])
+step_distance = 1.8
+
+[node name="StepAudio" type="AudioStreamPlayer3D" parent="Footsteeps" unique_id=723212111]
+unit_size = 2.0
+max_distance = 15.0
+max_polyphony = 2

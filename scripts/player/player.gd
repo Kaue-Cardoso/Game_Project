@@ -12,6 +12,7 @@ const CollectibleItem = preload("res://scripts/items/collectible_item.gd")
 @onready var head: Node3D = $Head
 @onready var hand_socket: Marker3D = $Head/Camera3D/HandSocket
 @onready var interaction_ray: RayCast3D = $Head/Camera3D/InteractionRay
+@onready var footsteps: Node3D = $Footsteeps
 
 var round_spawn_transform: Transform3D
 
@@ -152,7 +153,7 @@ func _physics_process(delta: float) -> void:
 		velocity.z = 0.0
 
 	move_and_slide()
-
+	footsteps.update_footsteps(delta, controls_enabled and not input_direction.is_zero_approx())
 
 func try_pick_up() -> void:
 
@@ -186,3 +187,5 @@ func reset_for_round() -> void:
 	inventory.selection_cursor = 0
 	vitals.reset_for_round()
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	
+	footsteps.reset_for_round()
